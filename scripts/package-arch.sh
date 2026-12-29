@@ -67,6 +67,7 @@ strip "${BUILD_DIR}/usr/bin/gestures-panel" 2>/dev/null || true
 # Copy desktop and icon assets
 install -m 644 "${ROOT_DIR}/apps/panel/resources/icon.png" "${BUILD_DIR}/usr/share/icons/hicolor/512x512/apps/gestures-panel.png"
 install -m 644 "${ROOT_DIR}/LICENSE" "${BUILD_DIR}/usr/share/licenses/gestures/LICENSE"
+install -m 644 "${ROOT_DIR}/LICENSE.upstream" "${BUILD_DIR}/usr/share/licenses/gestures/LICENSE.upstream"
 
 cat << 'EOF' > "${BUILD_DIR}/usr/share/applications/gestures-panel.desktop"
 [Desktop Entry]
@@ -109,6 +110,7 @@ builddate = ${BUILD_DATE}
 packager = ferstar <https://github.com/ferstar/gestures>
 size = ${INSTALLED_SIZE}
 arch = ${PKG_ARCH}
+license = LicenseRef-MITNC-1.1
 license = MIT
 depend = libinput
 depend = xdotool

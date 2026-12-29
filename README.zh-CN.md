@@ -1,5 +1,9 @@
 # Gestures (中文文档)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+本仓库中由 ferstar 新增和修改的部分采用 [MITNC-1.1](LICENSE)。上游 [riley-martin/gestures](https://github.com/riley-martin/gestures) 原有代码继续采用原 MIT 许可证，版权声明见 [LICENSE.upstream](LICENSE.upstream)。
+
 [English](./README.md) | 简体中文
 
 基于 Linux libinput 的触控板手势工具与图形配置面板。直接调用 libinput API 而非解析 debug 文本输出，Wayland 下直写 `/dev/uinput` 虚拟指针设备（同时兼容 X11），支持三指拖拽与自定义手势命令。

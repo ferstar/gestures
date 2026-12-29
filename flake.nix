@@ -48,6 +48,8 @@
 
             # Ensure dynamic libraries can be found at runtime
             postInstall = ''
+              install -Dm644 ${./LICENSE} "$out/share/licenses/${name}/LICENSE"
+              install -Dm644 ${./LICENSE.upstream} "$out/share/licenses/${name}/LICENSE.upstream"
               wrapProgram $out/bin/${name} \
                 --prefix LD_LIBRARY_PATH : ${pkgs.lib.makeLibraryPath buildInputs}
             '';

@@ -2,7 +2,7 @@
 name = "gestures"
 version.workspace = true
 edition = "2021"
-license = "MIT"
+license-file = "../../LICENSE"
 description = "Libinput based touchpad gestures program"
 repository = "https://github.com/ferstar/gestures"
 keywords = ["touchpad", "gestures", "libinput", "multitouch", "linux"]

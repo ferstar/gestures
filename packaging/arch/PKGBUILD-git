@@ -5,7 +5,7 @@ pkgrel=1
 pkgdesc="Fast libinput-based touchpad gestures daemon and GUI configuration panel (VCS)"
 arch=('x86_64' 'aarch64')
 url="https://github.com/ferstar/gestures"
-license=('MIT')
+license=('LicenseRef-MITNC-1.1' 'MIT')
 depends=(
     'libinput'
     'xdotool'
@@ -88,4 +88,5 @@ EOF
 
     install -Dm644 "apps/panel/resources/icon.png" "$pkgdir/usr/share/icons/hicolor/512x512/apps/gestures-panel.png"
     install -Dm644 "LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+    install -Dm644 "LICENSE.upstream" "$pkgdir/usr/share/licenses/$pkgname/LICENSE.upstream"
 }

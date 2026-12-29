@@ -92,6 +92,9 @@ X-GNOME-Autostart-Phase=Applications
 X-GNOME-Autostart-enabled=true
 EOF
 
+install -Dm644 "${ROOT_DIR}/LICENSE" "${BUILD_DIR}/usr/share/doc/gestures/LICENSE"
+install -Dm644 "${ROOT_DIR}/LICENSE.upstream" "${BUILD_DIR}/usr/share/doc/gestures/LICENSE.upstream"
+
 # Generate control file
 cat << EOF > "${BUILD_DIR}/DEBIAN/control"
 Package: gestures

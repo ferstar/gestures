@@ -1,5 +1,9 @@
 # Gestures
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+New and modified portions by ferstar are licensed under [MITNC-1.1](LICENSE). Original code from [riley-martin/gestures](https://github.com/riley-martin/gestures) remains under its original MIT license and copyright notice in [LICENSE.upstream](LICENSE.upstream).
+
 English | [简体中文](./README.zh-CN.md)
 
 A libinput-based touchpad gesture handler and GUI settings panel for Linux. It talks directly to the libinput API instead of parsing debug output, and writes to `/dev/uinput` for low-latency dragging on Wayland (with X11 support).
