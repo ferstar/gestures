@@ -23,7 +23,12 @@
     ]
     (system:
       let
-        toolchain = fenix.packages.${system}.stable.toolchain;
+        # libloading 0.9 requires Rust 1.88. Pin its manifest independently of
+        # the Fenix/nixpkgs revisions so system dependencies stay unchanged.
+        toolchain = (fenix.packages.${system}.toolchainOf {
+          channel = "1.88.0";
+          sha256 = "431b7c5c0b9a511d8e31d29b378bbc74124e8521f14beb92d3a5a5f7e7e55449";
+        }).toolchain;
 
         pkgs = import nixpkgs {
           inherit system;
@@ -68,7 +73,7 @@
         devShells.default = craneLib.devShell {
           inherit buildInputs;
           nativeBuildInputs = nativeBuildInputs ++ [ toolchain pkgs.nixpkgs-fmt ];
-          RUST_SRC_PATH = "${pkgs.rust.packages.stable.rustPlatform.rustLibSrc}";
+          RUST_SRC_PATH = "${toolchain}/lib/rustlib/src/rust/library";
         };
       }
     );

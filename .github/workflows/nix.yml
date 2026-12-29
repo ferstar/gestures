@@ -50,3 +50,7 @@ jobs:
         run: nix flake check
       - name: Build with nix
         run: nix build
+      - name: Verify license notices
+        run: |
+          cmp LICENSE result/share/licenses/gestures/LICENSE
+          cmp LICENSE.upstream result/share/licenses/gestures/LICENSE.upstream
